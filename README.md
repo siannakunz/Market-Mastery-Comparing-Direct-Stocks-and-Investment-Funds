@@ -1,0 +1,2 @@
+# Market-Mastery-Comparing-Direct-Stocks-and-Investment-Funds
+Guia abrangente sobre o mercado de investimentos brasileiro, focado especialmente na comparação entre o investimento direto em ações e a alocação via fundos de investimento. Ele reúne uma vasta gama de fontes, desde análises acadêmicas e guias práticos de grandes corretoras até transcrições de conversas com os maiores gestores de ativos do país
